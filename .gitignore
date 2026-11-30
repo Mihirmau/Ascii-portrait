@@ -1,0 +1,9 @@
+tools/preview/
+tools/__pycache__/
+.vercel/
+dist/
+node_modules/
+.env
+.env.*
+.codex/
+.agents/

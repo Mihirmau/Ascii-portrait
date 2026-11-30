@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Living ASCII Portrait</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="wallpaper" aria-label="Living ASCII Portrait Wallpaper"></canvas>
+  <section class="music" aria-label="Portrait music">
+    <button id="music-play" type="button" hidden>Play music</button>
+    <button id="music-toggle" type="button" aria-expanded="false" aria-controls="music-panel">Music · Earrings</button>
+    <div id="music-panel" hidden>
+      <p class="music-title">Earrings <span>Malcolm Todd</span></p>
+      <label class="music-file-label" for="music-file">Choose audio file</label>
+      <input id="music-file" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" aria-describedby="music-help" />
+      <audio id="music-audio" controls loop preload="auto" hidden aria-label="Portrait background music"></audio>
+      <p id="music-help" role="status">Loading Earrings. You can also choose an audio file from your device.</p>
+      <a href="https://www.youtube.com/watch?v=a4tdS3IB294" target="_blank" rel="noopener noreferrer">Listen on YouTube</a>
+    </div>
+  </section>
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+  <script src="music.js"></script>
+</body>
+</html>
